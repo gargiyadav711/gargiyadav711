@@ -1,10 +1,8 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,50:7F1D1D,100:DC2626&text=Gargi%20Yadav&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20CSE%20Student&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,50:7F1D1D,100:DC2626&text=Gargi%20Yadav&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20Developer%20%7C%20CSE%20Student&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Reality;Full+Stack+Developer+in+Progress;React+%7C+JavaScript+%7C+Node.js;Learning+%7C+Building+%7C+Innovating;Code.+Create.+Repeat." />
-
-**Building meaningful digital experiences through code.**
 
 <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-991B1B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Passion-Problem%20Solving-DC2626?style=for-the-badge"/>
@@ -18,16 +16,16 @@
 
 Hi! I'm **Gargi Yadav**, a Computer Science Engineering student passionate about building interactive applications and solving real-world problems through technology.
 
-- 🎓 B.Tech CSE student at Ajay Kumar Garg Engineering College.
-- 💻 Interested in Full Stack Development and Software Engineering.
-- 🚀 Building interactive web applications and AI-powered solutions.
-- 🧠 Strengthening my Data Structures and Algorithms skills.
-- 🌱 Exploring backend development, databases and intelligent applications.
-- ✨ Always curious to learn, experiment and create.
+- B.Tech CSE student at Ajay Kumar Garg Engineering College.
+- Interested in Full Stack Development and Software Engineering.
+- Building interactive web applications and AI-powered solutions.
+- Strengthening my Data Structures and Algorithms skills.
+- Exploring backend development, databases and intelligent applications.
+- Always curious to learn, experiment and create.
 
 ---
 
-## ⚡ Tech Stack
+##  Tech Stack
 
 **Languages**
 
@@ -55,7 +53,7 @@ Hi! I'm **Gargi Yadav**, a Computer Science Engineering student passionate about
 
 ---
 
-## 🔥 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -130,7 +128,7 @@ Exploring new ideas, developing full-stack applications and experimenting with A
 
 ---
 
-## 🎯 Currently Focusing On
+## Currently Focusing On
 
 - Building scalable full-stack applications.
 - Improving problem-solving and DSA skills.

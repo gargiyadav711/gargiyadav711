@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="880" height="148" role="img">
+  <style>
+    .sq { opacity: 0; animation: sqCycle 12s ease-in-out infinite; }
+    @keyframes sqCycle {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      74% { opacity: 1; }
+      80% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .d0 { animation-delay: 0.00s; }
+    .d1 { animation-delay: 0.08s; }
+    .d2 { animation-delay: 0.16s; }
+    .d3 { animation-delay: 0.24s; }
+    .d4 { animation-delay: 0.32s; }
+    .d5 { animation-delay: 0.40s; }
+    .d6 { animation-delay: 0.48s; }
+    .d7 { animation-delay: 0.56s; }
+    .d8 { animation-delay: 0.64s; }
+    .d9 { animation-delay: 0.72s; }
+    .d10 { animation-delay: 0.80s; }
+    .d11 { animation-delay: 0.88s; }
+    .d12 { animation-delay: 0.96s; }
+    .d13 { animation-delay: 1.04s; }
+    .d14 { animation-delay: 1.12s; }
+    .d15 { animation-delay: 1.20s; }
+    .d16 { animation-delay: 1.28s; }
+    .d17 { animation-delay: 1.36s; }
+    .d18 { animation-delay: 1.44s; }
+    .d19 { animation-delay: 1.52s; }
+    .d20 { animation-delay: 1.60s; }
+    .d21 { animation-delay: 1.68s; }
+    .d22 { animation-delay: 1.76s; }
+    .d23 { animation-delay: 1.84s; }
+    .d24 { animation-delay: 1.92s; }
+    .d25 { animation-delay: 2.00s; }
+    .d26 { animation-delay: 2.08s; }
+    .d27 { animation-delay: 2.16s; }
+    .d28 { animation-delay: 2.24s; }
+    .d29 { animation-delay: 2.32s; }
+  </style>
+  <rect x="0" y="0" width="880" height="148" rx="12" fill="#0c0c10" stroke="#1e1e26" stroke-width="1"/>
+  <rect x="16" y="18" width="8" height="8" rx="2" fill="#ff2a3c"/>
+  <text x="32" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#a1a1aa">stack</text>
+  <text x="862" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#62626e">ls ./stack | wc -l  10</text>
+  <line x1="16" y1="38" x2="864" y2="38" stroke="#1e1e26" stroke-width="1"/>
+  <rect x="25.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="47.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d0" x="47.0" y="67.0" width="30" height="30" rx="6" fill="#ff2a3c"/>
+  <text x="62.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">JS</text>
+  <text x="62.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">JavaScript</text>
+  <rect x="109.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="131.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d3" x="131.0" y="67.0" width="30" height="30" rx="6" fill="#8c1420"/>
+  <text x="146.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">C3</text>
+  <text x="146.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">CSS</text>
+  <rect x="193.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="215.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d6" x="215.0" y="67.0" width="30" height="30" rx="6" fill="#ff2a3c"/>
+  <text x="230.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">PY</text>
+  <text x="230.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">Python</text>
+  <rect x="277.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="299.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d10" x="299.0" y="67.0" width="30" height="30" rx="6" fill="#ff2a3c"/>
+  <text x="314.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">TS</text>
+  <text x="314.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">TypeScript</text>
+  <rect x="361.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="383.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d13" x="383.0" y="67.0" width="30" height="30" rx="6" fill="#cf1b2c"/>
+  <text x="398.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">H5</text>
+  <text x="398.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">HTML</text>
+  <rect x="445.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="467.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d16" x="467.0" y="67.0" width="30" height="30" rx="6" fill="#cf1b2c"/>
+  <text x="482.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">EJ</text>
+  <text x="482.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">EJS</text>
+  <rect x="529.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="551.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d20" x="551.0" y="67.0" width="30" height="30" rx="6" fill="#cf1b2c"/>
+  <text x="566.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">RE</text>
+  <text x="566.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">React</text>
+  <rect x="613.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="635.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d23" x="635.0" y="67.0" width="30" height="30" rx="6" fill="#cf1b2c"/>
+  <text x="650.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">NX</text>
+  <text x="650.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">Next.js</text>
+  <rect x="697.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="719.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d26" x="719.0" y="67.0" width="30" height="30" rx="6" fill="#8c1420"/>
+  <text x="734.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">TW</text>
+  <text x="734.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">Tailwind…</text>
+  <rect x="781.0" y="54" width="74" height="74" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect x="803.0" y="67.0" width="30" height="30" rx="6" fill="#16161c"/>
+  <rect class="sq d29" x="803.0" y="67.0" width="30" height="30" rx="6" fill="#ff2a3c"/>
+  <text x="818.0" y="86.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f4f5">VT</text>
+  <text x="818.0" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#a1a1aa">Vite</text>
+</svg>

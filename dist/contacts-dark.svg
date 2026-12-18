@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 194" width="880" height="194" role="img">
+  <style>
+    .sq { opacity: 0; animation: sqCycle 12s ease-in-out infinite; }
+    @keyframes sqCycle {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      74% { opacity: 1; }
+      80% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .d0 { animation-delay: 0.00s; }
+    .d1 { animation-delay: 0.08s; }
+    .d2 { animation-delay: 0.16s; }
+    .d3 { animation-delay: 0.24s; }
+    .d4 { animation-delay: 0.32s; }
+    .d5 { animation-delay: 0.40s; }
+    .d6 { animation-delay: 0.48s; }
+    .d7 { animation-delay: 0.56s; }
+    .d8 { animation-delay: 0.64s; }
+    .d9 { animation-delay: 0.72s; }
+    .d10 { animation-delay: 0.80s; }
+    .d11 { animation-delay: 0.88s; }
+    .d12 { animation-delay: 0.96s; }
+    .d13 { animation-delay: 1.04s; }
+    .d14 { animation-delay: 1.12s; }
+    .d15 { animation-delay: 1.20s; }
+    .d16 { animation-delay: 1.28s; }
+    .d17 { animation-delay: 1.36s; }
+    .d18 { animation-delay: 1.44s; }
+    .d19 { animation-delay: 1.52s; }
+    .d20 { animation-delay: 1.60s; }
+    .d21 { animation-delay: 1.68s; }
+    .d22 { animation-delay: 1.76s; }
+    .d23 { animation-delay: 1.84s; }
+    .d24 { animation-delay: 1.92s; }
+    .d25 { animation-delay: 2.00s; }
+    .d26 { animation-delay: 2.08s; }
+    .d27 { animation-delay: 2.16s; }
+    .d28 { animation-delay: 2.24s; }
+    .d29 { animation-delay: 2.32s; }
+  </style>
+  <rect x="0" y="0" width="880" height="134" rx="12" fill="#0c0c10" stroke="#1e1e26" stroke-width="1"/>
+  <rect x="16" y="18" width="8" height="8" rx="2" fill="#ff2a3c"/>
+  <text x="32" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#a1a1aa">contacts</text>
+  <text x="862" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#62626e">cat ~/.links | xargs</text>
+  <line x1="16" y1="38" x2="864" y2="38" stroke="#1e1e26" stroke-width="1"/>
+  <rect x="361.0" y="54" width="158" height="62" rx="8" fill="#111117" stroke="#22222c" stroke-width="1"/>
+  <rect class="sq d0" x="373.0" y="68" width="8" height="8" rx="2" fill="#ff2a3c"/>
+  <text x="387.0" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#f4f4f5">GitHub</text>
+  <text x="373.0" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#62626e">github.com/gargiya…</text>
+  <rect x="0" y="146" width="880" height="48" rx="10" fill="#0c0c10" stroke="#1e1e26" stroke-width="1"/>
+  <text x="20" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#ff2a3c">&gt;</text>
+  <text x="34" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f4f4f5">git push origin main</text>
+  <rect x="460" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d0" x="460" y="166" width="8" height="8" rx="2" fill="#4a0e14"/>
+  <rect x="471" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d1" x="471" y="166" width="8" height="8" rx="2" fill="#4a0e14"/>
+  <rect x="482" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d3" x="482" y="166" width="8" height="8" rx="2" fill="#4a0e14"/>
+  <rect x="493" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d5" x="493" y="166" width="8" height="8" rx="2" fill="#4a0e14"/>
+  <rect x="504" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d7" x="504" y="166" width="8" height="8" rx="2" fill="#4a0e14"/>
+  <rect x="515" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d8" x="515" y="166" width="8" height="8" rx="2" fill="#4a0e14"/>
+  <rect x="526" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d10" x="526" y="166" width="8" height="8" rx="2" fill="#8c1420"/>
+  <rect x="537" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d12" x="537" y="166" width="8" height="8" rx="2" fill="#8c1420"/>
+  <rect x="548" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d14" x="548" y="166" width="8" height="8" rx="2" fill="#8c1420"/>
+  <rect x="559" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d15" x="559" y="166" width="8" height="8" rx="2" fill="#8c1420"/>
+  <rect x="570" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d17" x="570" y="166" width="8" height="8" rx="2" fill="#8c1420"/>
+  <rect x="581" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d19" x="581" y="166" width="8" height="8" rx="2" fill="#8c1420"/>
+  <rect x="592" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d21" x="592" y="166" width="8" height="8" rx="2" fill="#cf1b2c"/>
+  <rect x="603" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d22" x="603" y="166" width="8" height="8" rx="2" fill="#cf1b2c"/>
+  <rect x="614" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d24" x="614" y="166" width="8" height="8" rx="2" fill="#cf1b2c"/>
+  <rect x="625" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d26" x="625" y="166" width="8" height="8" rx="2" fill="#cf1b2c"/>
+  <rect x="636" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d28" x="636" y="166" width="8" height="8" rx="2" fill="#cf1b2c"/>
+  <rect x="647" y="166" width="8" height="8" rx="2" fill="#16161c"/>
+  <rect class="sq d29" x="647" y="166" width="8" height="8" rx="2" fill="#ff2a3c"/>
+  <text x="860" y="174" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#62626e">Writing objects: 100%, done.</text>
+</svg>

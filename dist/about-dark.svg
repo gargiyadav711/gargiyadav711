@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 224" width="880" height="224" role="img">
+  <style>
+    .sq { opacity: 0; animation: sqCycle 12s ease-in-out infinite; }
+    @keyframes sqCycle {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      74% { opacity: 1; }
+      80% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .d0 { animation-delay: 0.00s; }
+    .d1 { animation-delay: 0.08s; }
+    .d2 { animation-delay: 0.16s; }
+    .d3 { animation-delay: 0.24s; }
+    .d4 { animation-delay: 0.32s; }
+    .d5 { animation-delay: 0.40s; }
+    .d6 { animation-delay: 0.48s; }
+    .d7 { animation-delay: 0.56s; }
+    .d8 { animation-delay: 0.64s; }
+    .d9 { animation-delay: 0.72s; }
+    .d10 { animation-delay: 0.80s; }
+    .d11 { animation-delay: 0.88s; }
+    .d12 { animation-delay: 0.96s; }
+    .d13 { animation-delay: 1.04s; }
+    .d14 { animation-delay: 1.12s; }
+    .d15 { animation-delay: 1.20s; }
+    .d16 { animation-delay: 1.28s; }
+    .d17 { animation-delay: 1.36s; }
+    .d18 { animation-delay: 1.44s; }
+    .d19 { animation-delay: 1.52s; }
+    .d20 { animation-delay: 1.60s; }
+    .d21 { animation-delay: 1.68s; }
+    .d22 { animation-delay: 1.76s; }
+    .d23 { animation-delay: 1.84s; }
+    .d24 { animation-delay: 1.92s; }
+    .d25 { animation-delay: 2.00s; }
+    .d26 { animation-delay: 2.08s; }
+    .d27 { animation-delay: 2.16s; }
+    .d28 { animation-delay: 2.24s; }
+    .d29 { animation-delay: 2.32s; }
+  </style>
+  <rect x="0" y="0" width="880" height="224" rx="12" fill="#0c0c10" stroke="#1e1e26" stroke-width="1"/>
+  <rect x="16" y="18" width="8" height="8" rx="2" fill="#ff2a3c"/>
+  <text x="32" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#a1a1aa">about</text>
+  <text x="862" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#62626e">git log --graph</text>
+  <line x1="16" y1="38" x2="864" y2="38" stroke="#1e1e26" stroke-width="1"/>
+  <line x1="36" y1="66" x2="36" y2="194" stroke="#cf1b2c" stroke-width="2" stroke-opacity="0.55"/>
+  <rect x="31" y="61" width="10" height="10" rx="2" fill="#16161c" stroke="#0c0c10" stroke-width="1.5"/>
+  <rect class="sq d0" x="31" y="61" width="10" height="10" rx="2" fill="#ff2a3c"/>
+  <text x="56" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ff2a3c">33eb993</text>
+  <rect x="122" y="56" width="92" height="18" rx="4" fill="#3b0a10" stroke="#cf1b2c" stroke-width="0.8"/>
+  <text x="168" y="69" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#ff6b78">HEAD -&gt; main</text>
+  <text x="224" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f4f4f5">building gargiyadav711 with Python</text>
+  <rect x="31" y="93" width="10" height="10" rx="2" fill="#16161c" stroke="#0c0c10" stroke-width="1.5"/>
+  <rect class="sq d7" x="31" y="93" width="10" height="10" rx="2" fill="#cf1b2c"/>
+  <text x="56" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ff2a3c">5354387</text>
+  <text x="122" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f4f4f5">building portfolio with JavaScript</text>
+  <rect x="31" y="125" width="10" height="10" rx="2" fill="#16161c" stroke="#0c0c10" stroke-width="1.5"/>
+  <rect class="sq d15" x="31" y="125" width="10" height="10" rx="2" fill="#cf1b2c"/>
+  <text x="56" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ff2a3c">7fcb5c2</text>
+  <text x="122" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f4f4f5">building Backend with JavaScript</text>
+  <rect x="31" y="157" width="10" height="10" rx="2" fill="#16161c" stroke="#0c0c10" stroke-width="1.5"/>
+  <rect class="sq d22" x="31" y="157" width="10" height="10" rx="2" fill="#cf1b2c"/>
+  <text x="56" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ff2a3c">2a2250c</text>
+  <text x="122" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f4f4f5">exploring open source, web architecture &amp; automation</text>
+  <rect x="31" y="189" width="10" height="10" rx="2" fill="#16161c" stroke="#0c0c10" stroke-width="1.5"/>
+  <rect class="sq d29" x="31" y="189" width="10" height="10" rx="2" fill="#cf1b2c"/>
+  <text x="56" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ff2a3c">d79efaf</text>
+  <text x="122" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f4f4f5">init: @gargiyadav711, github.com/gargiyadav711</text>
+</svg>

@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="./assets/gar-squares.png" width="180" alt="Gargi Yadav halftone portrait" />
-<br />
-<img src="./assets/name-pixel-red.png" alt="GARGI YADAV" />
+```text
+  ____    _    ____   ____ ___ 
+ / ___|  / \  |  _ \ / ___|_ _|
+| |  _  / _ \ | |_) | |  _ | | 
+| |_| |/ ___ \|  _ <| |_| || | 
+ \____/_/   \_\_| \_\\____|___|
+```
 
 `frontend & full-stack dev` · `b.tech cse @ akgec` · `ghaziabad / prayagraj`
 

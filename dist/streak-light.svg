@@ -42,7 +42,7 @@
   <rect x="0" y="0" width="880" height="200" rx="12" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
   <rect x="16" y="18" width="8" height="8" rx="2" fill="#e11d48"/>
   <text x="32" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#52525b">streak</text>
-  <text x="862" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">255 contributions in the last year</text>
+  <text x="862" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">256 contributions in the last year</text>
   <line x1="16" y1="38" x2="864" y2="38" stroke="#e4e4e7" stroke-width="1"/>
   <rect x="24" y="64" width="9" height="9" rx="2" fill="#f1f1f4"/>
   <rect x="24" y="76" width="9" height="9" rx="2" fill="#f1f1f4"/>
@@ -474,6 +474,7 @@
   <rect x="624" y="136" width="9" height="9" rx="2" fill="#f1f1f4"/>
   <rect class="sq d29" x="624" y="136" width="9" height="9" rx="2" fill="#fecdd3"/>
   <rect x="636" y="64" width="9" height="9" rx="2" fill="#f1f1f4"/>
+  <rect class="sq d29" x="636" y="64" width="9" height="9" rx="2" fill="#fecdd3"/>
   <rect x="636" y="76" width="9" height="9" rx="2" fill="#f1f1f4"/>
   <rect x="636" y="88" width="9" height="9" rx="2" fill="#f1f1f4"/>
   <rect x="636" y="100" width="9" height="9" rx="2" fill="#f1f1f4"/>
@@ -482,9 +483,9 @@
   <rect x="636" y="136" width="9" height="9" rx="2" fill="#f1f1f4"/>
   <line x1="666" y1="54" x2="666" y2="180" stroke="#e4e4e7" stroke-width="1"/>
   <text x="686" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8e8e98">CURRENT STREAK</text>
-  <text x="686" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#e11d48">8 days</text>
+  <text x="686" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#e11d48">9 days</text>
   <text x="686" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8e8e98">LONGEST STREAK</text>
   <text x="686" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#18181b">11 days</text>
   <text x="686" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8e8e98">TOTAL YEAR</text>
-  <text x="686" y="175" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#18181b">255</text>
+  <text x="686" y="175" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#18181b">256</text>
 </svg>

@@ -46,28 +46,28 @@
   <line x1="16" y1="38" x2="864" y2="38" stroke="#e4e4e7" stroke-width="1"/>
   <rect x="24" y="54" width="408" height="80" rx="8" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
   <rect class="sq d0" x="38" y="69" width="10" height="10" rx="2" fill="#e11d48"/>
-  <text x="56" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">Backend</text>
+  <text x="56" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">Event-Seat-booking</text>
   <text x="38" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#52525b">No description provided.</text>
   <rect x="38" y="113" width="8" height="8" rx="2" fill="#be123c"/>
-  <text x="52" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">JavaScript</text>
+  <text x="52" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">CSS</text>
   <text x="418" y="121" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">★ 0   forks 0</text>
   <rect x="448" y="54" width="408" height="80" rx="8" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
   <rect class="sq d10" x="462" y="69" width="10" height="10" rx="2" fill="#e11d48"/>
-  <text x="480" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">portfolio</text>
+  <text x="480" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">Backend</text>
   <text x="462" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#52525b">No description provided.</text>
   <rect x="462" y="113" width="8" height="8" rx="2" fill="#be123c"/>
   <text x="476" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">JavaScript</text>
   <text x="842" y="121" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">★ 0   forks 0</text>
   <rect x="24" y="146" width="408" height="80" rx="8" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
   <rect class="sq d20" x="38" y="161" width="10" height="10" rx="2" fill="#e11d48"/>
-  <text x="56" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">Logic-Game</text>
+  <text x="56" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">portfolio</text>
   <text x="38" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#52525b">No description provided.</text>
   <rect x="38" y="205" width="8" height="8" rx="2" fill="#be123c"/>
   <text x="52" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">JavaScript</text>
   <text x="418" y="213" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">★ 0   forks 0</text>
   <rect x="448" y="146" width="408" height="80" rx="8" fill="#fafafa" stroke="#e4e4e7" stroke-width="1"/>
   <rect class="sq d29" x="462" y="161" width="10" height="10" rx="2" fill="#e11d48"/>
-  <text x="480" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">SmartRecruit</text>
+  <text x="480" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#18181b">Logic-Game</text>
   <text x="462" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#52525b">No description provided.</text>
   <rect x="462" y="205" width="8" height="8" rx="2" fill="#be123c"/>
   <text x="476" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">JavaScript</text>

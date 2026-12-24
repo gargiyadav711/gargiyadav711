@@ -49,7 +49,7 @@
   <text x="480" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#52525b">languages</text>
   <text x="862" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">top 6</text>
   <line x1="464" y1="38" x2="864" y2="38" stroke="#e4e4e7" stroke-width="1"/>
-  <text x="49.5" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#18181b">214</text>
+  <text x="49.5" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#18181b">223</text>
   <rect x="34" y="193" width="9" height="9" rx="2" fill="#f1f1f4"/>
   <rect class="sq d0" x="34" y="193" width="9" height="9" rx="2" fill="#fb7185"/>
   <rect x="45" y="193" width="9" height="9" rx="2" fill="#f1f1f4"/>
@@ -498,7 +498,7 @@
   <rect x="793.5" y="136.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
   <rect class="sq d26" x="793.5" y="136.0" width="13" height="13" rx="2.5" fill="#e11d48"/>
   <rect x="809.5" y="56.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
-  <rect class="sq d27" x="809.5" y="56.0" width="13" height="13" rx="2.5" fill="#e11d48"/>
+  <rect class="sq d27" x="809.5" y="56.0" width="13" height="13" rx="2.5" fill="#fb7185"/>
   <rect x="809.5" y="72.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
   <rect class="sq d27" x="809.5" y="72.0" width="13" height="13" rx="2.5" fill="#fb7185"/>
   <rect x="809.5" y="88.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
@@ -514,7 +514,7 @@
   <rect x="825.5" y="72.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
   <rect class="sq d28" x="825.5" y="72.0" width="13" height="13" rx="2.5" fill="#fb7185"/>
   <rect x="825.5" y="88.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
-  <rect class="sq d28" x="825.5" y="88.0" width="13" height="13" rx="2.5" fill="#fb7185"/>
+  <rect class="sq d28" x="825.5" y="88.0" width="13" height="13" rx="2.5" fill="#fecdd3"/>
   <rect x="825.5" y="104.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
   <rect class="sq d28" x="825.5" y="104.0" width="13" height="13" rx="2.5" fill="#fecdd3"/>
   <rect x="825.5" y="120.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
@@ -526,28 +526,28 @@
   <rect x="841.5" y="72.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
   <rect class="sq d29" x="841.5" y="72.0" width="13" height="13" rx="2.5" fill="#fecdd3"/>
   <rect x="841.5" y="88.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
-  <rect class="sq d29" x="841.5" y="88.0" width="13" height="13" rx="2.5" fill="#fecdd3"/>
+  <rect class="sq d29" x="841.5" y="88.0" width="13" height="13" rx="2.5" fill="#52525b"/>
   <rect x="841.5" y="104.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
   <rect class="sq d29" x="841.5" y="104.0" width="13" height="13" rx="2.5" fill="#52525b"/>
   <rect x="841.5" y="120.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
   <rect class="sq d29" x="841.5" y="120.0" width="13" height="13" rx="2.5" fill="#52525b"/>
   <rect x="841.5" y="136.0" width="13" height="13" rx="2.5" fill="#f1f1f4"/>
-  <rect class="sq d29" x="841.5" y="136.0" width="13" height="13" rx="2.5" fill="#52525b"/>
+  <rect class="sq d29" x="841.5" y="136.0" width="13" height="13" rx="2.5" fill="#8e8e98"/>
   <rect x="472" y="163" width="10" height="10" rx="2" fill="#be123c"/>
   <text x="488" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#18181b">JavaScript</text>
-  <text x="650" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">67.8%</text>
+  <text x="650" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">68.3%</text>
   <rect x="668" y="163" width="10" height="10" rx="2" fill="#e11d48"/>
   <text x="684" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#18181b">CSS</text>
-  <text x="846" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">20.1%</text>
+  <text x="846" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">19.6%</text>
   <rect x="472" y="185" width="10" height="10" rx="2" fill="#fb7185"/>
   <text x="488" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#18181b">Python</text>
-  <text x="650" y="194" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">5.3%</text>
+  <text x="650" y="194" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">5.4%</text>
   <rect x="668" y="185" width="10" height="10" rx="2" fill="#fecdd3"/>
   <text x="684" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#18181b">TypeScript</text>
-  <text x="846" y="194" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">4.2%</text>
+  <text x="846" y="194" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">4.3%</text>
   <rect x="472" y="207" width="10" height="10" rx="2" fill="#52525b"/>
   <text x="488" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#18181b">HTML</text>
-  <text x="650" y="216" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">2.3%</text>
+  <text x="650" y="216" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">2.0%</text>
   <rect x="668" y="207" width="10" height="10" rx="2" fill="#8e8e98"/>
   <text x="684" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#18181b">EJS</text>
   <text x="846" y="216" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8e8e98">0.3%</text>

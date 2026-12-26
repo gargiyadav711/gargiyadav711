@@ -486,7 +486,7 @@
   <rect x="636" y="136" width="9" height="9" rx="2" fill="#f1f1f4"/>
   <line x1="666" y1="54" x2="666" y2="180" stroke="#e4e4e7" stroke-width="1"/>
   <text x="686" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8e8e98">CURRENT STREAK</text>
-  <text x="686" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#e11d48">2 days</text>
+  <text x="686" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#e11d48">0 days</text>
   <text x="686" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8e8e98">LONGEST STREAK</text>
   <text x="686" y="133" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#18181b">11 days</text>
   <text x="686" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8e8e98">TOTAL YEAR</text>
